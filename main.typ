@@ -217,7 +217,7 @@ In contrast, the Vespertilionidae, a family with a large number of host species,
 
 Range area plays an important role as predictor for hosts species within the Molossidae family with a mean of absolute SV of 0.285 (SE 0.059) compared to the global mean of 0.139 (SE 0.010).
 There appears to be a trend of larger range areas among molossid that are hosts of betacoronaviruses than among other families and unknown hosts (@sup2), but the small number of host species limits our analyses and could simply introduce a bias.
-Within the four molossids hosts, only two species present significantly higher SV: _Molossus molossus_ and _Mops condylurus_ respectively have SV of 0.39 and 0.38.
+Within the four molossids hosts, only two species present significantly higher SV: _Molossus molossus_ and _Mops condylurus_ respectively have SV of 0.391 and 0.384.
 The two other host species (_Mops plicatus_ and _Tadaria brasiliensis_) have SV that are close to the overall average.
 Although there is indeed a relationship between range size and the SV (@trois), it is hard to conclude if this relationship is any more distinct or stronger in the Molossidae than in other families.
 
@@ -233,7 +233,7 @@ The morphological traits of the Pteropodidae are highly specific and distinct fr
   caption: [*Relationship between SV and body mass values for species hosts of betacoronaviruses.* The different colors represent the families, selected based on the number of species they contain: Vespertilionidae, Rhinolophidae, Pteropodidae, Phyllostomidae, Molossidae, Mormoopidae and Hipposideridae. Each dot represents a species known to be host of betacoronaviruses.]
 )<bodymass>
  
-For species known to be hosts within the Mormoopidae family, just being part of this family is highly predictive of the host status (family average SV of 0.13) compared to host species within other families.
+For species known to be hosts within the Mormoopidae family, just being part of this family is highly predictive of the host status (family average SV of 0.132) compared to host species within other families.
 The Mormoopidae is a small family that contains only two genera (_Mormoops_ and _Pteronotus_) for which our dataset covers a total of eleven species.
 Mormoopids range from the southwestern United States to southern Brazil, in the Greater Antilles, Lesser Antilles, Dutch West Indes, and Trinidad and Tobago, and are exclusively insectivorous @DaVALOS_2006 @Simmons_Conway_2001.
 This family has the highest ratio of host species to unknown host species (four known hosts to seven unknown hosts), which could lead the model to conclude that phylogeny explains the host status of species belonging to this family.

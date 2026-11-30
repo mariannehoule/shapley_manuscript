@@ -90,7 +90,7 @@ The final output of our host-virus interaction dataset is thus a list of bat spe
 As predictors of our model, we used species traits from the COMBINE database @soria_combine_2021, a publicly available dataset built from an extensive review of published mammal trait sources between 1999 and 2020. 
 It originally contained 54 intrinsic and extrinsic traits providing useful information on morphology, reproduction, diet, biogeography, life habit, phenology, behavior, home range, and density for 1,342 bat species. 
 COMBINE has the useful feature of imputing missing data for non-biogeographical traits that already have 20% or more of existing data, which makes it more complete than other traits databases such as PanTHERIA @jones_pantheria_2009 or EltonTraits @wilman_eltontraits_2014. 
-Trait data often suffer similar sampling biases as interaction data, especially for bats, which makes it challenging to find useable information for certain traits such as life-history. 
+Trait data often suffer sampling biases, especially for bats, which makes it challenging to find useable information for certain traits such as life-history. 
 The COMBINE data imputation process in part helps to overcome the availability issues associated with this type of data. 
 For a more complete set of predictors, we also added 15 variables on geographical range, climatic conditions, and human population densities from the PanTHERIA database (which covers 1,116 bat species), because these variables seem particularly predictive of host-virus interactions @becker_optimising_2022 @han_undiscovered_2016 @olival_host_2017. 
 We also added the bat family as an input feature to test the likelihood of clustering among host species @han_undiscovered_2016. 
@@ -106,7 +106,7 @@ Our merged interaction-trait dataset covered 1,335 bat species, 92 of which are 
 
 In order to avoid data leakage by overloading the model with duplicate information, we excluded redundant features from COMBINE that provide very similar information: we removed diet data from EltonTraits to prioritize diet data from PHYLACINE @phylacine as the latter had higher coverage, thus needing less additional data imputation. 
 We applied two exclusion criteria for the trait data: baseline coverage and variation threshold. 
-For the baseline coverage, we excluded any traits that greater than 50% of missing values @becker_optimising_2022, which mostly impacted life history variables, since these data are particularly sparse for wildlife species. 
+For the baseline coverage, we excluded any traits that had greater than 50% of missing values @becker_optimising_2022, which mostly impacted life history variables, since these data are particularly sparse for wildlife species. 
 For the variation threshold, we excluded traits that had more than 97% homogeneity @becker_optimising_2022. 
 This ensured that no variable that is homogeneous to almost all bat species is used in model training, therefore optimizing the classification process. 
 The 50% baseline coverage and the 97% homogeneity thresholds were determined partly by drawing on those used in #cite(<becker_optimising_2022>, form: "prose") and partly by testing stricter and less strict thresholds, neither of which improved the model's performance. 
@@ -171,8 +171,8 @@ The top three features probably add a lot of information as predictors, whereas 
 
 These results highlight the importance of biogeographical features, specifically range area and range limits, as predictors of hosts of betacoronaviruses.
 @trois shows how a larger geographic range area corresponds to higher SV, which means that larger areas contribute more importantly to the predictions.
-From an ecological standpoint, a larger area could increase encounters with other species and thus increase risks of transmission and exposure to pathogens @Guy_Ratcliffe_Mideo_2020 @Lindenfors_Nunn_Jones_Cunningham_Sechrest_Gittleman_2007.
-A recent study highlighted that larger range size predicts higher viral diversity in bat species @becker_2025, which also underscores the importance of range area as a key factor in determining the viral status of bats.
+From an ecological standpoint, a larger area could increase encounters with other species and thus increase risks of transmission and exposure to pathogens @Lindenfors_Nunn_Jones_Cunningham_Sechrest_Gittleman_2007.
+Recent studies highlighted that larger range size predicts higher viral diversity in bat species @Guy_Ratcliffe_Mideo_2020 @becker_2025, which also underscores the importance of range area as a key factor in determining the viral status of bats.
 We observe that maximum latitude values greater than 25°N are associated with higher SV, whereas those less than 25°N tend toward zero (@trois).
 We expected that maximum latitudes reflecting relatively southern distribution ranges would contribute significantly -- based on predictions of increased new interactions in the Amazon and new mammal hosts in Africa @poisot_network_2023 -- but it turned out to be the opposite.
 The highest SV correspond to maximum latitudes between 25°N and 75°N and maximum longitudes between 60°E and 130°E (@trois), suggesting that these species range primarily in Europe and Asia, including a cluster in Eastern Asia.
@@ -204,7 +204,7 @@ The importance of higher human population densities as a predictor of host statu
 We found that there are various ways to serve as a host for betacoronaviruses across phylogenetic scales, and that the family-level scale shows how traits that are specific to a certain family also tends to become its most important predictors.
 As shown in @facet, some traits such as range area, adult body mass, and interbirth interval contribute differently depending on the family.
 However, some other traits contribute in a similar way across families, _e.g._ habitat breadth, which can be unexpected considering that habitat breadth is usually linked to geographic range size.
-One might think that the contribution of habitat breadth would be similar as that of the range size, since a larger geographic range might result in occupying more different habitats @Lindenfors_Nunn_Jones_Cunningham_Sechrest_Gittleman_2007.
+One might think that the contribution of habitat breadth would be similar as that of the range size, since a larger geographic range might result in occupying more different habitats @Slatyer_2013.
 However, SV tend to boost the most informative features, here range area, whereas habitat breadth likely does not add more information.
 The family-specific traits that stand out the most are range area for the Molossidae, adult body mass and forearm length for the Pteropodidae, family for the Mormoopidae, and interbirth interval for the Phyllostomidae.
 Families with a small number of host species, such as the Molossidae and the Phyllostomidae, can stand out more easily from the global average.
@@ -237,7 +237,7 @@ For species known to be hosts within the Mormoopidae family, just being part of 
 The Mormoopidae is a small family that contains only two genera (_Mormoops_ and _Pteronotus_) for which our dataset covers a total of eleven species.
 Mormoopids range from the southwestern United States to southern Brazil, in the Greater Antilles, Lesser Antilles, Dutch West Indes, and Trinidad and Tobago, and are exclusively insectivorous @DaVALOS_2006 @Simmons_Conway_2001.
 This family has the highest ratio of host species to unknown host species (four known hosts to seven unknown hosts), which could lead the model to conclude that phylogeny explains the host status of species belonging to this family.
-Also, this result is likely due to an undersampling of the traits of the Mormoopidae, leading to a lack of information on those traits and, consequently, a particularly significant contribution from the small number of variables for which information is available. If more information were available on the functional traits of the Mormoopidae, the “family” feature would probably contribute less.
+Also, this result is likely due to an undersampling of the traits of the Mormoopidae, leading to a lack of information on those traits and, consequently, a particularly significant contribution from the small number of features for which information is available. If more information were available on the functional traits of the Mormoopidae, the “family” feature might probably contribute less.
 Thus, this result is probably more indicating about the model's behavior and how information is learned through the training process rather than about the phylogeny and immunology of the Mormoopidae. 
 The SV for the family feature is also slightly higher in species belonging to the Rhinolophidae than in species from other families, which underscores existing taxonomic biases regarding the close evolutionary relationship between this family and betacoronaviruses @latinne_origin_2024.
 
@@ -293,7 +293,7 @@ Each of these scales also seems to recapture existing sampling phylogenetic or g
 Due to their reliance on ecological traits, environmental covariates, and phylogenetic relationships, trait-based models tend to reflect spatial and phylogenetic trends @becker_optimising_2022.
 At the global scale, the most predictive features (range area, maximum latitude and human population density) appear to be closely linked to geographic sampling biases and to proximity to areas of high population density @cohen_coronavirus_2023 @albery_urban-adapted_2022.
 When looking at SV by family, we risk to recapture phylogenetic sampling biases.
-For example, the model learned that belonging to the Mormoopidae family is a significant predictor of host status for species within that family, which is likely a bias resulting from the small number of species in that family and the high ratio of hosts and unknown hosts.
+For example, the model learned that belonging to the Mormoopidae family is a significant predictor of host status for species within that family, which may be due to a bias resulting from the small number of species in that family, the high ratio of hosts and unknown hosts, and lack of information on other intrinsic traits.
 Nonetheless, this result demonstrates the model’s ability to effectively capture trends during training and to highlight them when making predicting host status of bats. 
 
 Our approach has demonstrated the usefulness of SV as a post-hoc, model-agnostic method for interpreting individual predictions.

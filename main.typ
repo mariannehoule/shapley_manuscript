@@ -299,9 +299,10 @@ Nonetheless, this result demonstrates the model’s ability to effectively captu
 Our approach has demonstrated the usefulness of SV as a post-hoc, model-agnostic method for interpreting individual predictions.
 This method can easily be applied to models that have already been trained and can also be used on new samples, making it very efficient and versatile to improve the transparency of ML models. 
 
-= Acknowledgments 
+= Acknowledgements 
 
-We acknowledge that this study was conducted on land within the traditional unceded territory of the Saint Lawrence Iroquoian, Anishinabewaki, Mohawk, Huron-Wendat, and Omàmiwininiwak nations. MH was founded through (...)
+We acknowledge that this study was conducted on land within the traditional unceded territory of the Saint Lawrence Iroquoian, Anishinabewaki, Mohawk, Huron-Wendat, and Omàmiwininiwak nations. 
+*Add funding information*
 
 #showbibliography("reference_april.bib")
 

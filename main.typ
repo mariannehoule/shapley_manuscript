@@ -237,7 +237,7 @@ For species known to be hosts within the Mormoopidae family, just being part of 
 The Mormoopidae is a small family that contains only two genera (_Mormoops_ and _Pteronotus_) for which our dataset covers a total of eleven species.
 Mormoopids range from the southwestern United States to southern Brazil, in the Greater Antilles, Lesser Antilles, Dutch West Indes, and Trinidad and Tobago, and are exclusively insectivorous @DaVALOS_2006 @Simmons_Conway_2001.
 This family has the highest ratio of host species to unknown host species (four known hosts to seven unknown hosts), which could lead the model to conclude that phylogeny explains the host status of species belonging to this family.
-Also, this result is likely due to an undersampling of the traits of the Mormoopidae, leading to a lack of information on those traits and, consequently, a particularly significant contribution from the small number of features for which information is available. If more information were available on the functional traits of the Mormoopidae, the “family” feature might probably contribute less.
+Also, this result may be due to an undersampling of the traits of the Mormoopidae, leading to a lack of information on those traits and, consequently, a particularly significant contribution from the small number of features for which information is available. If more information were available on the functional traits of the Mormoopidae, the “family” feature might probably contribute less.
 Thus, this result is probably more indicating about the model's behavior and how information is learned through the training process rather than about the phylogeny and immunology of the Mormoopidae. 
 The SV for the family feature is also slightly higher in species belonging to the Rhinolophidae than in species from other families, which underscores existing taxonomic biases regarding the close evolutionary relationship between this family and betacoronaviruses @latinne_origin_2024.
 
@@ -260,7 +260,7 @@ One of the most interesting properties of SV is their ability to explain an indi
 Here, we seek to understand what makes bat species host betacoronaviruses and how this varies from one to another.
 @ens shows variations in traits contribution among species, at both the inter-family and intra-family scales.
 As expected, species from different families have different SV and exhibit patterns similar to those seen in the family-level analysis: *a)* interbirth interval is important for the species within the  family Phyllostomidae, *b)* the family feature contributes highly for the mormoopid species and the rhinolophid species and *c)* range size, maximum latitude and human population density are overall highly predictive of bat hosts.
-On the other hand, body mass does not play a significant role in predicting the status of the pteropodid species. 
+On the other hand, body mass does not play a significant role here in predicting the status of the pteropodid species. 
 
 The marked variation among species within the same family (here Vespertilionidae) highlights how interspecific variation manifests to affect ability to host, and possibly to transmit, viruses.
 This result shows that even species within the same family—that share a stronger phylogenetic relationship and similar traits—have different SV, meaning that different features contributed to making the individual predictions.
